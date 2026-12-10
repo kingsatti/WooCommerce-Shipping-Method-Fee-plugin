@@ -3,7 +3,7 @@
  * Plugin Name: Qaisar Satti Shipping Method Fee
  * Plugin URI: https://store.qaisarsatti.com/download/free-woocommerce-shipping-method-fee-plugin/
  * Description: Adds a shipping method with a fixed fee that you can add to any WooCommerce shipping zone.
- * Version: 1.0.0
+ * Version: 1.0.1
  * Requires Plugins: woocommerce
  * Text Domain: qaisarsatti-shippingfee
  * Author: Qaisar Satti
@@ -19,6 +19,7 @@ add_action(
 	function () {
 		if ( class_exists( \Automattic\WooCommerce\Utilities\FeaturesUtil::class ) ) {
 			\Automattic\WooCommerce\Utilities\FeaturesUtil::declare_compatibility( 'custom_order_tables', __FILE__, true );
+			\Automattic\WooCommerce\Utilities\FeaturesUtil::declare_compatibility( 'cart_checkout_blocks', __FILE__, true );
 		}
 	}
 );
