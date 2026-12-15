@@ -8,7 +8,7 @@
  * Text Domain: qaisarsatti-shippingfee
  * Author: Qaisar Satti
  * Author URI: https://store.qaisarsatti.com
- * License: GPLv2 or later
+ * License: MIT
  */
 
 defined( 'ABSPATH' ) || exit;
